@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>BIRKLEY HOME 360</title>
+<meta charset="utf-8">
+<meta name="viewport" content="target-densitydpi=device-dpi, width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no, minimal-ui" />
+<style> @-ms-viewport { width: device-width; } </style>
+<link rel="stylesheet" href="vendor/reset.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="multiple-scenes ">
+
+<div id="pano"></div>
+
+<div id="sceneList">
+  <ul class="scenes">
+    
+      <a href="javascript:void(0)" class="scene" data-id="0-1_foyer">
+        <li class="text">1_FOYER</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="1-2_hallway">
+        <li class="text">2_HALLWAY</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="2-3_greatroom">
+        <li class="text">3_GREATROOM</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="3-4_greatroom-2">
+        <li class="text">4_GREATROOM 2</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="4-5_kitchen">
+        <li class="text">5_KITCHEN</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="5-6_kitchen-2">
+        <li class="text">6_KITCHEN 2</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="6-7_dining">
+        <li class="text">7_DINING</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="7-8_stair">
+        <li class="text">8_STAIR</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="8-9_landing-1">
+        <li class="text">9_LANDING 1</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="9-10_landing-2">
+        <li class="text">10_LANDING 2</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="10-11_upstair">
+        <li class="text">11_UPSTAIR</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="11-12_upstair-2">
+        <li class="text">12_UPSTAIR 2</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="12-13-bonus-room">
+        <li class="text">13-BONUS ROOM</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="13-14_laundry">
+        <li class="text">14_LAUNDRY</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="14-15_vanity">
+        <li class="text">15_VANITY</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="15-16_bedroom-3">
+        <li class="text">16_BEDROOM 3</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="16-17_bedroom-3-closet">
+        <li class="text">17_BEDROOM 3 CLOSET</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="17-18_bedroom-2">
+        <li class="text">18_BEDROOM 2</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="18-19_bedroom-2-closet">
+        <li class="text">19_BEDROOM 2 CLOSET</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="19-20_primary-bed-room">
+        <li class="text">20_PRIMARY BED ROOM</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="20-21_walk-in-closet">
+        <li class="text">21_WALK IN CLOSET</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="21-22_ensuite-bath">
+        <li class="text">22_ENSUITE BATH</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="22-23_ensuite">
+        <li class="text">23_ENSUITE</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="23-24_basement-greatroom">
+        <li class="text">24_BASEMENT GREATROOM</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="24-25_basement-kitchen">
+        <li class="text">25_BASEMENT KITCHEN</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="25-26_basement-bedroom">
+        <li class="text">26_BASEMENT BEDROOM</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="26-27_basement-bath">
+        <li class="text">27_BASEMENT BATH</li>
+      </a>
+    
+  </ul>
+</div>
+
+<div id="titleBar">
+  <h1 class="sceneName"></h1>
+</div>
+
+<a href="javascript:void(0)" id="autorotateToggle">
+  <img class="icon off" src="img/play.png">
+  <img class="icon on" src="img/pause.png">
+</a>
+
+<a href="javascript:void(0)" id="fullscreenToggle">
+  <img class="icon off" src="img/fullscreen.png">
+  <img class="icon on" src="img/windowed.png">
+</a>
+
+<a href="javascript:void(0)" id="sceneListToggle">
+  <img class="icon off" src="img/expand.png">
+  <img class="icon on" src="img/collapse.png">
+</a>
+
+<a href="javascript:void(0)" id="viewUp" class="viewControlButton viewControlButton-1">
+  <img class="icon" src="img/up.png">
+</a>
+<a href="javascript:void(0)" id="viewDown" class="viewControlButton viewControlButton-2">
+  <img class="icon" src="img/down.png">
+</a>
+<a href="javascript:void(0)" id="viewLeft" class="viewControlButton viewControlButton-3">
+  <img class="icon" src="img/left.png">
+</a>
+<a href="javascript:void(0)" id="viewRight" class="viewControlButton viewControlButton-4">
+  <img class="icon" src="img/right.png">
+</a>
+<a href="javascript:void(0)" id="viewIn" class="viewControlButton viewControlButton-5">
+  <img class="icon" src="img/plus.png">
+</a>
+<a href="javascript:void(0)" id="viewOut" class="viewControlButton viewControlButton-6">
+  <img class="icon" src="img/minus.png">
+</a>
+
+<script src="vendor/screenfull.min.js" ></script>
+<script src="vendor/bowser.min.js" ></script>
+<script src="vendor/marzipano.js" ></script>
+
+<script src="data.js"></script>
+<script src="index.js"></script>
+
+</body>
+</html>
